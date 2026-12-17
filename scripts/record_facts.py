@@ -64,7 +64,7 @@ facts.record('review.ua.patterns', sum(r['cases'].startswith('UA') for r in rev)
 # Exact (Clopper-Pearson) 95% upper bound for 0 hits in n: 1 - 0.025**(1/n)
 for key, n in [('10k.mobile', den['10k_mobile']), ('r100k.mobile', den['r100k'])]:
     facts.record(f'bound.{key}.pct', round(100 * (1 - 0.025 ** (1 / n)), 4),
-                 f'95% upper bound (%) on root pages hitting case 1-4 via script-created events, 0 of {n} ({key})')
+                 f'Upper end (%) of the exact two-sided 95% interval for 0 of {n} root pages ({key})')
 
 if os.path.exists('code/sg_ctor.jsonl'):
     sg = [json.loads(l) for l in open('code/sg_ctor.jsonl')]

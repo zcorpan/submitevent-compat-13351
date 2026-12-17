@@ -1,11 +1,11 @@
 {
  "bound.10k.mobile.pct": {
   "value": 0.0524,
-  "definition": "95% upper bound (%) on root pages hitting case 1-4 via script-created events, 0 of 7042 (10k.mobile)"
+  "definition": "Upper end (%) of the exact two-sided 95% interval for 0 of 7042 root pages (10k.mobile)"
  },
  "bound.r100k.mobile.pct": {
   "value": 0.0103,
-  "definition": "95% upper bound (%) on root pages hitting case 1-4 via script-created events, 0 of 35710 (r100k.mobile)"
+  "definition": "Upper end (%) of the exact two-sided 95% interval for 0 of 35710 root pages (r100k.mobile)"
  },
  "budget.tib": {
   "value": 2.3,

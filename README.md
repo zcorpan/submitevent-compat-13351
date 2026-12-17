@@ -15,16 +15,16 @@ They differ only when a shadow tree contains the value or the target:
 ## What this research did
 
 1. Checked Chromium's history. Chrome 152<!--lit-->–154<!--lit--> stable shipped what amounts to model (b) for all three events, `submitter` included, both UA-fired and script-created. Chrome 155<!--lit--> reverted the getters, and 156<!--lit--> added a skip-rule exception.
-2. Scanned HTTP Archive response bodies (script and HTML, 2026-12-01 crawl) for the three constructors. The scan covered the top-10k sample table (7,042<!--pages.10k.mobile--> mobile and 5,882<!--pages.10k.desktop--> desktop root pages) and the mobile rank = 100000<!--lit--> bucket (35,710<!--pages.r100k.mobile--> root pages).
+2. Scanned HTTP Archive response bodies (script and HTML, 2026-12-01 crawl) for the three constructors. The scan covered the top-10k sample table (root and secondary pages; denominators 7,042<!--pages.10k.mobile--> mobile and 5,882<!--pages.10k.desktop--> desktop root pages) and the mobile rank = 100000<!--lit--> bucket (35,710<!--pages.r100k.mobile--> root pages).
 3. Scanned 3,743<!--npm.packages.scanned--> npm packages (the listed component libraries and polyfills, plus the most popular packages for web-component, form, popover, dialog and polyfill keywords) and Sourcegraph's public code index.
-4. Reviewed every distinct call passing a `submitter` or `source` (19<!--review.all.patterns--> code patterns): which tree the value and target are in, whether the event is composed, and when the value is read. Live copies of the HTTP Archive hits were reviewed as code. No pages were loaded in a browser, because no pattern hit a case that a browser run would need to confirm.
+4. Reviewed 19<!--review.all.patterns--> distinct code patterns: all 11<!--review.httparchive.patterns--> HTTP Archive patterns passing a `submitter` or `source`, and the npm and code search patterns that weren't tests, including 2<!--review.ua.patterns--> that read a UA-fired event's `submitter` after dispatch. For each: which tree the value and target are in, whether the event is composed, and when the value is read. Live copies of the HTTP Archive hits were reviewed as code. No pages were loaded in a browser, because no pattern hit a case that a browser run would need to confirm.
 
 ## Summary
 
 **No real-world code found hits case 1<!--lit--> or 2<!--lit-->.** In the HTTP Archive scans, 11<!--review.httparchive.patterns--> distinct code patterns construct one of these events with a value. All are `SubmitEvent` except one `CommandEvent`, and none passes a `source` to `ToggleEvent`. In 0<!--review.httparchive.case.hits--> of them does any of cases 1<!--lit-->–4<!--lit--> apply:
 
 - **Same tree.** Custom button components dispatch on their own `closest("form")` with the host as submitter: IKEA's Skapa (also on Qualtrics feedback pages), Bill.com's Tri, Essent's crnt. Others are `form.querySelector` submitters (ni.com, tennis-point.de), Conform's `requestSubmit` fallback with an appended button (pantone.com), or a Crédit Agricole `mds-button` that finds its `CommandEvent` target via `getRootNode().getElementById`.
-- **Value detached or equal to the target.** The Flits Shopify store-credit app passes a never-inserted `<button>`. A Shopware checkout plugin passes the form itself. Neither is ever retargeted or nulled.
+- **Value detached or equal to the target.** The Flits Shopify store-credit app passes a never-inserted `<button>`. A Shopware checkout plugin passes the form itself. Neither is ever retargeted or nulled. A Shopify Hydrogen storefront builds a `SubmitEvent` with a light-DOM form as submitter and never dispatches it.
 - **None composed.** No call passes `composed: true`, so case 2<!--lit--> can't occur.
 - **Re-dispatch.** A Shopify theme's `add-multiplier` element re-dispatches one stored `SubmitEvent` on every click. It's all light DOM, so (b)'s post-dispatch value is unchanged.
 
@@ -34,11 +34,11 @@ npm and code search found the same shapes. KoliBri passes the form as its own su
 
 **`submitter` versus today.** (a) and (b) share case 3<!--lit-->: for a script-created event whose submitter is inside a shadow tree, listeners outside it see the host. No found code passes a submitter from inside a shadow tree to a target outside it. Custom buttons pass their host, which is already what listeners would see. Where (b) goes further than (a) for `submitter` (cases 1<!--lit-->, 2<!--lit--> and nulling after dispatch), nothing found qualifies either.
 
-**The UA-fired change in #13351 is where the reads after dispatch are.** `aspnet-client-validation` cancels the native submit, awaits validation plus a `setTimeout`, and then reads the original event's `submitter` for its name, value and `formaction`. A hydration-replay runtime (`@jasonshimmy/custom-elements-runtime`) clones captured events' `submitter` later too. Both read null under #13351 only when the form is in a shadow tree, which is rare for these (ASP.NET forms are almost always light DOM). This is what Chromium's `SubmitEventSubmitterReadAfterShadowDispatch` counter measures.
+**The UA-fired change in #13351 is where the reads after dispatch are.** `aspnet-client-validation` cancels the native submit, awaits validation plus a `setTimeout`, and then reads the original event's `submitter` for its name, value and `formaction`. A hydration-replay runtime (`@jasonshimmy/custom-elements-runtime`) clones captured events' `submitter` later too. Both<!--review.ua.patterns--> read null under #13351 only when the form is in a shadow tree, which is rare for these (ASP.NET forms are almost always light DOM). This is what Chromium's `SubmitEventSubmitterReadAfterShadowDispatch` counter measures.
 
 ## How much the data can tell
 
-The scans can rule out common patterns, not rare ones. 0<!--lit--> hits gives exact 95%<!--lit--> upper bounds of 0.0524<!--bound.10k.mobile.pct-->% of top-10k mobile root pages and 0.0103<!--bound.r100k.mobile.pct-->% of rank-100k mobile root pages for code that hits case 1<!--lit-->–4<!--lit--> through script-created events. That's coarse next to Blink's informal functional-breakage threshold of 0.001%<!--lit--> of page loads. Chrome's two months of (b) in stable add weight, but absence of reports is weak evidence.
+The scans can rule out common patterns, not rare ones. 0<!--review.httparchive.case.hits--> root pages in either slice loaded code that, judged by code review of live copies of the matched scripts, hits case 1<!--lit-->–4<!--lit--> through a script-created event. The upper ends of the exact (Clopper–Pearson) two-sided 95%<!--lit--> intervals are 0.0524<!--bound.10k.mobile.pct-->% of top-10k mobile root pages and 0.0103<!--bound.r100k.mobile.pct-->% of mobile root pages in the rank = 100000<!--lit--> bucket, counting only calls the regex found. That's coarse next to Blink's informal functional-breakage threshold of 0.001%<!--lit--> of page loads. Chrome's six weeks of (b) in stable add weight, but absence of reports is weak evidence.
 
 What the method misses:
 
@@ -54,11 +54,11 @@ Use counters that would close the gap. Chrome is the natural place, since its co
 - Script-created `CommandEvent`/`ToggleEvent`/`SubmitEvent` dispatches where the value retargets to the target and the value isn't the target (case 1<!--lit-->, under (b) no dispatch).
 - Composed script-created dispatches whose path is truncated by the value (case 2<!--lit-->). Chrome already truncates these, so the counter measures what's shipping.
 - `submitter` reads on script-created events where retargeting changes the result, during or after dispatch (case 3<!--lit-->, and case 4<!--lit--> under (a)).
-- Reads after dispatch where (b) would return null on a script-created event (case 4<!--lit--> under (b)). Chromium's existing `SubmitEventSubmitterReadAfterShadowDispatch` (6175<!--lit-->) covers this only for UA-fired events. Its chromestatus data starts on 2026-12-10, at 0<!--lit--> so far, and it won't reach stable until it ships there.
+- Reads after dispatch where (b) would return null on a script-created event (case 4<!--lit--> under (b)). Chromium's existing `SubmitEventSubmitterReadAfterShadowDispatch` (6175<!--lit-->) covers this only for UA-fired events. Its chromestatus data starts on 2026-12-10 and is zero so far (as of 2026-12-17), and it won't reach stable until it ships there.
 
 ## Conclusions
 
-- **Does (b) carry real compat risk compared with (a)?** None found. No code in the scans, npm or code search dispatches a script-created event at a host with a value from inside its shadow tree, or passes `composed: true` with a value. Chrome shipped (b) in stable for two months without a known site report. The risk that remains is unseen code, bounded above.
+- **Does (b) carry real compat risk compared with (a)?** None found. No code in the scans, npm or code search dispatches a script-created event at a host with a value from inside its shadow tree, or passes `composed: true` with a value. Chrome shipped (b) in stable for six weeks without a known site report. The risk that remains is unseen code, bounded above.
 - **`submitter` under (a) and (b) compared with today.** Both change `submitter` only when the submitter is in a shadow tree the target or listener is outside of, and no found code does that. (b) adds nulling after dispatch when the form is in a shadow tree. No script-created hit reads `submitter` after dispatch: the one re-dispatch is in the light DOM, and the after-dispatch reads found are on UA-fired events (#13351's own change).
 - **Measuring what's left.** The counters listed above, especially case 1<!--lit--> and the post-dispatch read for script-created events.
 
@@ -71,15 +71,15 @@ Use counters that would close the gap. Chrome is the natural place, since its co
 
 ## 1. HTTP Archive
 
-| | top-10k desktop | top-10k mobile | rank-100k mobile |
+| | top-10k desktop | top-10k mobile | rank = 100000<!--lit--> bucket, mobile |
 |---|---|---|---|
 | Root pages | 5,882<!--pages.10k.desktop--> | 7,042<!--pages.10k.mobile--> | 35,710<!--pages.r100k.mobile--> |
 | Root pages with any of the three constructors | 55<!--scan.10k.rootpages.desktop--> | 54<!--scan.10k.rootpages.mobile--> | 1,247<!--scan.r100k.rootpages.mobile--> |
-| Root pages with `SubmitEvent` + submitter | 3<!--scan.10k.SubmitEvent.value.pages.desktop--> | 3<!--scan.10k.SubmitEvent.value.pages.mobile--> | 25<!--scan.r100k.SubmitEvent.value.pages.mobile--> |
+| Root pages with `SubmitEvent` + a value | 3<!--scan.10k.SubmitEvent.value.pages.desktop--> | 3<!--scan.10k.SubmitEvent.value.pages.mobile--> | 25<!--scan.r100k.SubmitEvent.value.pages.mobile--> |
 | Root pages with `CommandEvent` + source | 0<!--scan.10k.CommandEvent.value.pages.desktop--> | 0<!--scan.10k.CommandEvent.value.pages.mobile--> | 0<!--scan.r100k.CommandEvent.value.pages.mobile--> |
 | Root pages with `ToggleEvent` + source | 0<!--scan.10k.ToggleEvent.value.pages.desktop--> | 0<!--scan.10k.ToggleEvent.value.pages.mobile--> | 0<!--scan.r100k.ToggleEvent.value.pages.mobile--> |
 
-The Crédit Agricole `CommandEvent` was on a secondary page, so it isn't in the root-page counts. Most `ToggleEvent` constructions (31<!--scan.10k.ToggleEvent.bodies--> and 175<!--scan.r100k.ToggleEvent.bodies--> distinct bodies) are popover polyfills and components re-firing `toggle`/`beforetoggle` with only `oldState`/`newState`.
+The Crédit Agricole `CommandEvent` was on a secondary page, so it isn't in the root-page counts. Of the 31<!--scan.10k.ToggleEvent.bodies--> (top-10k, root and secondary pages) and 175<!--scan.r100k.ToggleEvent.bodies--> (rank bucket) distinct bodies constructing `ToggleEvent`, none passes `source`. The ones in the reviewed snippets re-fire `toggle`/`beforetoggle` with only `oldState`/`newState`, as popover polyfills and components do.
 
 Queries: [queries/scan_10k.sql](queries/scan_10k.sql) → [queries/scan_10k.json](queries/scan_10k.json), [queries/scan_r100k.sql](queries/scan_r100k.sql) → [queries/scan_r100k.json](queries/scan_r100k.json). Each returns matching responses with up to 300<!--snippet.before--> characters before and 500<!--snippet.after--> after each call. [scripts/classify_scan.py](scripts/classify_scan.py) groups the calls by distinct body and flags those passing `submitter`/`source` (`*_calls.json`).
 
@@ -89,7 +89,7 @@ Queries: [queries/scan_10k.sql](queries/scan_10k.sql) → [queries/scan_10k.json
 
 npm: [scripts/npm_scan.py](scripts/npm_scan.py) downloads each package's latest tarball and greps for the constructors. Of 3,743<!--npm.packages.scanned--> packages, 27<!--npm.packages.ctor--> construct one of the events and 11<!--npm.packages.value--> pass a value (regex, before review; some are tests or comments).
 
-Code search: Sourcegraph's public streaming API ([scripts/sg_parse.py](scripts/sg_parse.py), [scripts/extract_ctors.py](scripts/extract_ctors.py)) returned 384<!--sg.matches--> matches in 62<!--sg.repos--> repositories, hitting its shard limits. That left 23<!--sg.calls.value--> calls passing a value outside engine and test-suite repos, mostly tests. GitHub code search wasn't available (no token in this environment).
+Code search: Sourcegraph's public streaming API ([scripts/sg_parse.py](scripts/sg_parse.py), [scripts/extract_ctors.py](scripts/extract_ctors.py)) returned 384<!--sg.matches--> matches in 62<!--sg.repos--> repositories, hitting its shard limits. That left 23<!--sg.calls.value--> calls passing a value outside engine repos, mostly tests. GitHub code search wasn't available (no token in this environment).
 
 ## 3. Chromium history
 

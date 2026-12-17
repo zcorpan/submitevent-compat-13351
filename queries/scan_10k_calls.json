@@ -1,0 +1,1329 @@
+[
+ {
+  "body_fp": "-3995527025850793132",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 6,
+  "pages": [
+   "https://galxboy.co.za/",
+   "https://nishatlinen.com/",
+   "https://www.diy-artclub.com/",
+   "https://www.indigo.ca/",
+   "https://www.libas.in/"
+  ],
+  "urls": [
+   "https://galxboy.co.za/cdn/shopifycloud/checkout-web/assets/c1/sandbox.C2Bvzfu4.worker.js",
+   "https://nishatlinen.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.C2Bvzfu4.worker.js",
+   "https://www.diy-artclub.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.C2Bvzfu4.worker.js"
+  ]
+ },
+ {
+  "body_fp": "-3995527025850793132",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 6,
+  "pages": [
+   "https://galxboy.co.za/",
+   "https://nishatlinen.com/",
+   "https://www.diy-artclub.com/",
+   "https://www.indigo.ca/",
+   "https://www.libas.in/"
+  ],
+  "urls": [
+   "https://galxboy.co.za/cdn/shopifycloud/checkout-web/assets/c1/sandbox.C2Bvzfu4.worker.js",
+   "https://nishatlinen.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.C2Bvzfu4.worker.js",
+   "https://www.diy-artclub.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.C2Bvzfu4.worker.js"
+  ]
+ },
+ {
+  "body_fp": "-2425864559038385871",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 16,
+  "pages": [
+   "https://discoverpilgrim.com/",
+   "https://edikted.com/",
+   "https://flyingtiger.com/",
+   "https://havaianas.com.br/",
+   "https://highfy.pk/"
+  ],
+  "urls": [
+   "https://discoverpilgrim.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.HjQuj0HQ.worker.js",
+   "https://edikted.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.HjQuj0HQ.worker.js",
+   "https://flyingtiger.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.HjQuj0HQ.worker.js"
+  ]
+ },
+ {
+  "body_fp": "-2425864559038385871",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 16,
+  "pages": [
+   "https://discoverpilgrim.com/",
+   "https://edikted.com/",
+   "https://flyingtiger.com/",
+   "https://havaianas.com.br/",
+   "https://highfy.pk/"
+  ],
+  "urls": [
+   "https://discoverpilgrim.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.HjQuj0HQ.worker.js",
+   "https://edikted.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.HjQuj0HQ.worker.js",
+   "https://flyingtiger.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.HjQuj0HQ.worker.js"
+  ]
+ },
+ {
+  "body_fp": "-397915018560330877",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"toggle\", {",
+  "n_pages": 2,
+  "pages": [
+   "https://www.zdfheute.de/politik/ausland/front-lage-reisner-ukraine-krieg-russland-100.html",
+   "https://www.zdfheute.de/politik/deutschland/spd-klingbeil-vorsitz-schwesig-100.html"
+  ],
+  "urls": [
+   "https://psi.zdf.de/js/psi-sidebar.js"
+  ]
+ },
+ {
+  "body_fp": "853984869318916763",
+  "event": "SubmitEvent",
+  "has_value": false,
+  "args": "\"submit\",e",
+  "n_pages": 3,
+  "pages": [
+   "https://www.protothema.gr/",
+   "https://www.protothema.gr/politics/article/1925888/upoklopes-i-stratigiki-mitsotaki-oi-eisigiseis-gia-proores-kalpes-kai-ta-minumata-tis-ko-tis-nd/",
+   "https://www.protothema.gr/world/article/1925433/sta-vathia-kai-horis-periodo-haritos-peftei-o-aizenkot-i-narki-tou-neou-proupologismou-kai-o-netaniahou-pou-karadokei/"
+  ],
+  "urls": [
+   "https://www.protothema.gr/Content/dist/lib/validation/aspnetvalidation.min.js?v=nIJIyta6dhQDhBIOpUF3h57Lp56MlhCRm0eG-kR7B0U&k=bots-web-5d88dc94b6",
+   "https://www.protothema.gr/Content/dist/lib/validation/aspnetvalidation.min.js?v=nIJIyta6dhQDhBIOpUF3h57Lp56MlhCRm0eG-kR7B0U&k=bots-web-7c7d97b59c",
+   "https://www.protothema.gr/Content/dist/lib/validation/aspnetvalidation.min.js?v=nIJIyta6dhQDhBIOpUF3h57Lp56MlhCRm0eG-kR7B0U&k=web-5dcb755ff6"
+  ]
+ },
+ {
+  "body_fp": "6872492622146297219",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"toggle\",{bubbles:!0,newState:\"open\",oldState:\"open\"}",
+  "n_pages": 3,
+  "pages": [
+   "https://music.apple.com/",
+   "https://music.apple.com/us/station/holiday-hits/ra.6825447412",
+   "https://music.apple.com/us/station/jorja-smith-apple-music-live/ra.6841651905"
+  ],
+  "urls": [
+   "https://music.apple.com/assets/index~BNq2E3hH4J.js"
+  ]
+ },
+ {
+  "body_fp": "-4805242408833648076",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 64,
+  "pages": [
+   "https://bookoutlet.com/collections/all",
+   "https://chiikawamarket.jp/",
+   "https://chiikawamarket.jp/pages/chiikawapark",
+   "https://discoverpilgrim.com/products/10-niacinamide-face-serum-for-acne-marks",
+   "https://drdawoodstore.com/"
+  ],
+  "urls": [
+   "https://bookoutlet.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js",
+   "https://chiikawamarket.jp/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js",
+   "https://discoverpilgrim.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "-4805242408833648076",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 64,
+  "pages": [
+   "https://bookoutlet.com/collections/all",
+   "https://chiikawamarket.jp/",
+   "https://chiikawamarket.jp/pages/chiikawapark",
+   "https://discoverpilgrim.com/products/10-niacinamide-face-serum-for-acne-marks",
+   "https://drdawoodstore.com/"
+  ],
+  "urls": [
+   "https://bookoutlet.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js",
+   "https://chiikawamarket.jp/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js",
+   "https://discoverpilgrim.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "6849861110965876560",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 2,
+  "pages": [
+   "https://chiikawamarket.jp/pages/chiikawamovie",
+   "https://www.triveniworld.com/en-us/products/samsung-galaxy-note-20-ultra"
+  ],
+  "urls": [
+   "https://chiikawamarket.jp/cdn/shopifycloud/checkout-web/assets/c1/sandbox.DMP-FMp5.worker.js",
+   "https://www.triveniworld.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.DMP-FMp5.worker.js"
+  ]
+ },
+ {
+  "body_fp": "6849861110965876560",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 2,
+  "pages": [
+   "https://chiikawamarket.jp/pages/chiikawamovie",
+   "https://www.triveniworld.com/en-us/products/samsung-galaxy-note-20-ultra"
+  ],
+  "urls": [
+   "https://chiikawamarket.jp/cdn/shopifycloud/checkout-web/assets/c1/sandbox.DMP-FMp5.worker.js",
+   "https://www.triveniworld.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.DMP-FMp5.worker.js"
+  ]
+ },
+ {
+  "body_fp": "1825332164857388098",
+  "event": "SubmitEvent",
+  "has_value": true,
+  "args": "\\\"submit\\\", {\\n                                                    submitter: a,\\n                                                    cancelable: !0,\\n                                                }",
+  "n_pages": 1,
+  "pages": [
+   "https://www.ikea.com.tr/ucretsiz-nakliye-kampanyasi"
+  ],
+  "urls": [
+   "https://feedback.ikea.com/jfe/form/SV_es2O09UEbJeCH0q?Q_CHL=si&Q_CanScreenCapture=1"
+  ]
+ },
+ {
+  "body_fp": "-8410959057845445166",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 15,
+  "pages": [
+   "https://bookoutlet.com/",
+   "https://edikted.com/",
+   "https://jp.daisonet.com/",
+   "https://nishatlinen.com/",
+   "https://outfitters.com.pk/"
+  ],
+  "urls": [
+   "https://bookoutlet.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.C2Bvzfu4.worker.js",
+   "https://edikted.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.C2Bvzfu4.worker.js",
+   "https://jp.daisonet.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.C2Bvzfu4.worker.js"
+  ]
+ },
+ {
+  "body_fp": "-8410959057845445166",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 15,
+  "pages": [
+   "https://bookoutlet.com/",
+   "https://edikted.com/",
+   "https://jp.daisonet.com/",
+   "https://nishatlinen.com/",
+   "https://outfitters.com.pk/"
+  ],
+  "urls": [
+   "https://bookoutlet.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.C2Bvzfu4.worker.js",
+   "https://edikted.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.C2Bvzfu4.worker.js",
+   "https://jp.daisonet.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.C2Bvzfu4.worker.js"
+  ]
+ },
+ {
+  "body_fp": "-2647948263276219409",
+  "event": "CommandEvent",
+  "has_value": false,
+  "args": "\"command\",{command:this.command}",
+  "n_pages": 12,
+  "pages": [
+   "https://www.blocket.se/",
+   "https://www.blocket.se/28811368",
+   "https://www.blocket.se/28834758",
+   "https://www.dba.dk/",
+   "https://www.dba.dk/27367883"
+  ],
+  "urls": [
+   "https://assets.finn.no/pkg/@warp-ds/elements/2.17.0/packages/attention/index.js",
+   "https://assets.finn.no/pkg/@warp-ds/elements/v2/packages/attention/index.js"
+  ]
+ },
+ {
+  "body_fp": "-1559346293242689365",
+  "event": "CommandEvent",
+  "has_value": false,
+  "args": "\"command\",{command:this.command}",
+  "n_pages": 12,
+  "pages": [
+   "https://www.blocket.se/",
+   "https://www.blocket.se/28811368",
+   "https://www.blocket.se/28834758",
+   "https://www.dba.dk/",
+   "https://www.dba.dk/27367883"
+  ],
+  "urls": [
+   "https://assets.blocket.se/pkg/@warp-ds/elements/2.17.0/index.js",
+   "https://assets.blocket.se/pkg/@warp-ds/elements/v2/index.js",
+   "https://assets.blocket.se/pkg/@warp-ds/elements/~2/index.js"
+  ]
+ },
+ {
+  "body_fp": "7503651438757301429",
+  "event": "SubmitEvent",
+  "has_value": true,
+  "args": "\\\"submit\\\", {\\n                                                    submitter: a,\\n                                                    cancelable: !0,\\n                                                }",
+  "n_pages": 1,
+  "pages": [
+   "https://www.ikea.gr/"
+  ],
+  "urls": [
+   "https://feedback.ikea.com/jfe/form/SV_cCun9q4meAAzltk?Q_CHL=si&Q_CanScreenCapture=1"
+  ]
+ },
+ {
+  "body_fp": "105558634296812603",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://zerolifestyle.co/products/glide-zbuds"
+  ],
+  "urls": [
+   "https://zerolifestyle.co/cdn/shopifycloud/checkout-web/assets/c1/sandbox.DMP-FMp5.worker.js"
+  ]
+ },
+ {
+  "body_fp": "105558634296812603",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://zerolifestyle.co/products/glide-zbuds"
+  ],
+  "urls": [
+   "https://zerolifestyle.co/cdn/shopifycloud/checkout-web/assets/c1/sandbox.DMP-FMp5.worker.js"
+  ]
+ },
+ {
+  "body_fp": "-3575534200078318955",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"toggle\",{newState:n,oldState:r}",
+  "n_pages": 2,
+  "pages": [
+   "https://www.thalia.de/",
+   "https://www.thalia.de/themenwelten/weihnachten"
+  ],
+  "urls": [
+   "https://www.thalia.de/assets/static/shell.8ec384014e2d.js"
+  ]
+ },
+ {
+  "body_fp": "-3575534200078318955",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"beforetoggle\",{newState:\"closed\",oldState:\"open\",cancelable:!1}",
+  "n_pages": 2,
+  "pages": [
+   "https://www.thalia.de/",
+   "https://www.thalia.de/themenwelten/weihnachten"
+  ],
+  "urls": [
+   "https://www.thalia.de/assets/static/shell.8ec384014e2d.js"
+  ]
+ },
+ {
+  "body_fp": "-3575534200078318955",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"beforetoggle\",{newState:\"open\",oldState:\"closed\",cancelable:!0}",
+  "n_pages": 2,
+  "pages": [
+   "https://www.thalia.de/",
+   "https://www.thalia.de/themenwelten/weihnachten"
+  ],
+  "urls": [
+   "https://www.thalia.de/assets/static/shell.8ec384014e2d.js"
+  ]
+ },
+ {
+  "body_fp": "3359857490134174867",
+  "event": "CommandEvent",
+  "has_value": false,
+  "args": "\"command\",{command:this.command}",
+  "n_pages": 7,
+  "pages": [
+   "https://www.blocket.se/28811368",
+   "https://www.blocket.se/28834758",
+   "https://www.dba.dk/27367883",
+   "https://www.dba.dk/27445503",
+   "https://www.finn.no/482125647"
+  ],
+  "urls": [
+   "https://assets.finn.no/pkg/@warp-ds/elements/2.17.0/packages/button/index.js",
+   "https://assets.finn.no/pkg/@warp-ds/elements/v2/packages/button/index.js"
+  ]
+ },
+ {
+  "body_fp": "3331996764176736953",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 18,
+  "pages": [
+   "https://bookoutlet.com/privacy-policy",
+   "https://edikted.com/collections/holiday-shop",
+   "https://havaianas.com.br/pages/explore-baixe-o-app",
+   "https://jp.daisonet.com/pages/standardproductsec",
+   "https://one8.com/"
+  ],
+  "urls": [
+   "https://bookoutlet.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js",
+   "https://edikted.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js",
+   "https://havaianas.com.br/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "3331996764176736953",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 18,
+  "pages": [
+   "https://bookoutlet.com/privacy-policy",
+   "https://edikted.com/collections/holiday-shop",
+   "https://havaianas.com.br/pages/explore-baixe-o-app",
+   "https://jp.daisonet.com/pages/standardproductsec",
+   "https://one8.com/"
+  ],
+  "urls": [
+   "https://bookoutlet.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js",
+   "https://edikted.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js",
+   "https://havaianas.com.br/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "2312341255208847738",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"toggle\",{cancelable:!1,oldState,newState}",
+  "n_pages": 3,
+  "pages": [
+   "https://zellbury.com/",
+   "https://zellbury.com/collections/girls",
+   "https://zellbury.com/collections/winter-collection"
+  ],
+  "urls": [
+   "https://zellbury.com/cdn/shop/t/150/assets/popover-polyfill.js?v=119029313658895111201795672878"
+  ]
+ },
+ {
+  "body_fp": "2312341255208847738",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"beforetoggle\",{cancelable:!0,oldState:\"closed\",newState:\"open\"}",
+  "n_pages": 3,
+  "pages": [
+   "https://zellbury.com/",
+   "https://zellbury.com/collections/girls",
+   "https://zellbury.com/collections/winter-collection"
+  ],
+  "urls": [
+   "https://zellbury.com/cdn/shop/t/150/assets/popover-polyfill.js?v=119029313658895111201795672878"
+  ]
+ },
+ {
+  "body_fp": "2312341255208847738",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"beforetoggle\",{oldState:\"open\",newState:\"closed\"}",
+  "n_pages": 3,
+  "pages": [
+   "https://zellbury.com/",
+   "https://zellbury.com/collections/girls",
+   "https://zellbury.com/collections/winter-collection"
+  ],
+  "urls": [
+   "https://zellbury.com/cdn/shop/t/150/assets/popover-polyfill.js?v=119029313658895111201795672878"
+  ]
+ },
+ {
+  "body_fp": "-1314404814787119415",
+  "event": "SubmitEvent",
+  "has_value": false,
+  "args": "\"submit\",{bubbles:!0,cancelable:!0}",
+  "n_pages": 1,
+  "pages": [
+   "https://partner.trendyol.com/"
+  ],
+  "urls": [
+   "https://cdn.jsdelivr.net/npm/@trendyol/baklava@3.4.0-beta.9/dist/chunk-NM74WWXQ.js"
+  ]
+ },
+ {
+  "body_fp": "5159633582423931961",
+  "event": "CommandEvent",
+  "has_value": false,
+  "args": "\"command\",{command:this.command}",
+  "n_pages": 1,
+  "pages": [
+   "https://www.tori.fi/"
+  ],
+  "urls": [
+   "https://assets.tori.fi/pkg/@warp-ds/elements/2.17.0/index.js",
+   "https://assets.tori.fi/pkg/@warp-ds/elements/v2/index.js"
+  ]
+ },
+ {
+  "body_fp": "-4583624811223551396",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"toggle\",{cancelable:!1,oldState,newState}",
+  "n_pages": 2,
+  "pages": [
+   "https://offduty.in/",
+   "https://offduty.in/collections/all-denims-women"
+  ],
+  "urls": [
+   "https://offduty.in/cdn/shop/t/108/assets/popover-polyfill.js?v=119029313658895111201767366695"
+  ]
+ },
+ {
+  "body_fp": "-4583624811223551396",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"beforetoggle\",{cancelable:!0,oldState:\"closed\",newState:\"open\"}",
+  "n_pages": 2,
+  "pages": [
+   "https://offduty.in/",
+   "https://offduty.in/collections/all-denims-women"
+  ],
+  "urls": [
+   "https://offduty.in/cdn/shop/t/108/assets/popover-polyfill.js?v=119029313658895111201767366695"
+  ]
+ },
+ {
+  "body_fp": "-4583624811223551396",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"beforetoggle\",{oldState:\"open\",newState:\"closed\"}",
+  "n_pages": 2,
+  "pages": [
+   "https://offduty.in/",
+   "https://offduty.in/collections/all-denims-women"
+  ],
+  "urls": [
+   "https://offduty.in/cdn/shop/t/108/assets/popover-polyfill.js?v=119029313658895111201767366695"
+  ]
+ },
+ {
+  "body_fp": "1875177572945548145",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://jp.daisonet.com/blogs/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/%E9%87%8D%E8%A6%81-%E3%83%80%E3%82%A4%E3%82%BD%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E3%82%B9%E3%83%88%E3%82%A2-%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%E5%A4%89%E6%9B%B4%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B"
+  ],
+  "urls": [
+   "https://jp.daisonet.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "1875177572945548145",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://jp.daisonet.com/blogs/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/%E9%87%8D%E8%A6%81-%E3%83%80%E3%82%A4%E3%82%BD%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E3%82%B9%E3%83%88%E3%82%A2-%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E6%96%B9%E6%B3%95%E5%A4%89%E6%9B%B4%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B"
+  ],
+  "urls": [
+   "https://jp.daisonet.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "1156755873141287345",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 2,
+  "pages": [
+   "https://drdawoodstore.com/",
+   "https://www.bricobravo.com/"
+  ],
+  "urls": [
+   "https://drdawoodstore.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.HjQuj0HQ.worker.js",
+   "https://www.bricobravo.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.HjQuj0HQ.worker.js"
+  ]
+ },
+ {
+  "body_fp": "1156755873141287345",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 2,
+  "pages": [
+   "https://drdawoodstore.com/",
+   "https://www.bricobravo.com/"
+  ],
+  "urls": [
+   "https://drdawoodstore.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.HjQuj0HQ.worker.js",
+   "https://www.bricobravo.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.HjQuj0HQ.worker.js"
+  ]
+ },
+ {
+  "body_fp": "-3259029594769188443",
+  "event": "SubmitEvent",
+  "has_value": false,
+  "args": "\"submit\",{bubbles:!0,cancelable:!0}",
+  "n_pages": 2,
+  "pages": [
+   "https://partner.tgoyemek.com/",
+   "https://partner.tgoyemek.com/onboarding/satici-formu"
+  ],
+  "urls": [
+   "https://cdn.jsdelivr.net/npm/@trendyol/baklava@3.3.0-beta.9/dist/chunk-VU6LRFZR.js"
+  ]
+ },
+ {
+  "body_fp": "-8436958862291245364",
+  "event": "SubmitEvent",
+  "has_value": true,
+  "args": "\\\"submit\\\", {\\n                                                    submitter: a,\\n                                                    cancelable: !0,\\n                                                }",
+  "n_pages": 1,
+  "pages": [
+   "https://www.ikea.com.tr/"
+  ],
+  "urls": [
+   "https://feedback.ikea.com/jfe/form/SV_es2O09UEbJeCH0q?Q_CHL=si&Q_CanScreenCapture=1"
+  ]
+ },
+ {
+  "body_fp": "3099610367438128763",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://outfitters.com.pk/pages/men-artisanal-collection-1"
+  ],
+  "urls": [
+   "https://outfitters.com.pk/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "3099610367438128763",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://outfitters.com.pk/pages/men-artisanal-collection-1"
+  ],
+  "urls": [
+   "https://outfitters.com.pk/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "-5995174940405720844",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 2,
+  "pages": [
+   "https://www.limelight.pk/collections/velvet-pret",
+   "https://www.reitmans.com/collections/clothing"
+  ],
+  "urls": [
+   "https://www.limelight.pk/cdn/shopifycloud/checkout-web/assets/c1/sandbox.DMP-FMp5.worker.js",
+   "https://www.reitmans.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.DMP-FMp5.worker.js"
+  ]
+ },
+ {
+  "body_fp": "-5995174940405720844",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 2,
+  "pages": [
+   "https://www.limelight.pk/collections/velvet-pret",
+   "https://www.reitmans.com/collections/clothing"
+  ],
+  "urls": [
+   "https://www.limelight.pk/cdn/shopifycloud/checkout-web/assets/c1/sandbox.DMP-FMp5.worker.js",
+   "https://www.reitmans.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.DMP-FMp5.worker.js"
+  ]
+ },
+ {
+  "body_fp": "-2637342320326926005",
+  "event": "SubmitEvent",
+  "has_value": true,
+  "args": "\"submit\",{isTrusted:!0,bubbles:!0,cancelBubble:!1,cancelable:!0,composed:!1,submitter:u}",
+  "n_pages": 1,
+  "pages": [
+   "https://www.libas.in/"
+  ],
+  "urls": [
+   "https://cdn.shopify.com/s/files/1/0904/8490/0207/files/652.1bcd187a.storeFrontCredit.4.6.8_22470_147631767702_30-01-26.chunk.js"
+  ]
+ },
+ {
+  "body_fp": "-6600159595334198448",
+  "event": "SubmitEvent",
+  "has_value": true,
+  "args": "\"submit\",{isTrusted:!0,bubbles:!0,cancelBubble:!1,cancelable:!0,composed:!1,submitter:u}",
+  "n_pages": 2,
+  "pages": [
+   "https://www.libas.in/",
+   "https://www.libas.in/collections/sale"
+  ],
+  "urls": [
+   "https://cdn.shopify.com/s/files/1/0904/8490/0207/files/652.1bcd187a.storeFrontCredit.4.6.8_22470_147631767702_30-01-26.chunk.js"
+  ]
+ },
+ {
+  "body_fp": "-899955072048828893",
+  "event": "SubmitEvent",
+  "has_value": false,
+  "args": "\"submit\",t",
+  "n_pages": 2,
+  "pages": [
+   "https://www.infojobs.com.br/",
+   "https://www.infojobs.com.br/empregos-de-comercial-vendas.aspx"
+  ],
+  "urls": [
+   "https://ncdn.infojobs.com.br/mf-publicarea/js/vendors.61cbf1ba6317e88310d5.js"
+  ]
+ },
+ {
+  "body_fp": "819717848170841195",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://redtape.com/collections/vegan"
+  ],
+  "urls": [
+   "https://redtape.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "819717848170841195",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://redtape.com/collections/vegan"
+  ],
+  "urls": [
+   "https://redtape.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "2215118290001534603",
+  "event": "SubmitEvent",
+  "has_value": false,
+  "args": "\"submit\",e",
+  "n_pages": 2,
+  "pages": [
+   "https://www.sklavenitis.gr/",
+   "https://www.sklavenitis.gr/basket/"
+  ],
+  "urls": [
+   "https://www.sklavenitis.gr/Content/dist/lib/validation/aspnetvalidation.min.js?v=TFh6HvE9Et_m-H50t8iqFO74JqDm5tqvGpaaP30vBnc&k=web-56d4dfcf5d",
+   "https://www.sklavenitis.gr/Content/dist/lib/validation/aspnetvalidation.min.js?v=TFh6HvE9Et_m-H50t8iqFO74JqDm5tqvGpaaP30vBnc&k=web-77858f5cd9"
+  ]
+ },
+ {
+  "body_fp": "-4644848497933964325",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"toggle\",{newState:a,oldState:l}",
+  "n_pages": 2,
+  "pages": [
+   "https://justpaste.id/",
+   "https://justpaste.id/pages/terms"
+  ],
+  "urls": [
+   "https://justpaste.id/build/assets/vendor-CWvawa2b.js"
+  ]
+ },
+ {
+  "body_fp": "-4644848497933964325",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"beforetoggle\",{newState:\"closed\",oldState:\"open\",cancelable:!1}",
+  "n_pages": 2,
+  "pages": [
+   "https://justpaste.id/",
+   "https://justpaste.id/pages/terms"
+  ],
+  "urls": [
+   "https://justpaste.id/build/assets/vendor-CWvawa2b.js"
+  ]
+ },
+ {
+  "body_fp": "-4644848497933964325",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"beforetoggle\",{newState:\"open\",oldState:\"closed\",cancelable:!0}",
+  "n_pages": 2,
+  "pages": [
+   "https://justpaste.id/",
+   "https://justpaste.id/pages/terms"
+  ],
+  "urls": [
+   "https://justpaste.id/build/assets/vendor-CWvawa2b.js"
+  ]
+ },
+ {
+  "body_fp": "-5335111240374446138",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"toggle\",{newState:n,oldState:r}",
+  "n_pages": 1,
+  "pages": [
+   "https://www.thalia.de/"
+  ],
+  "urls": [
+   "https://www.thalia.de/assets/static/shell.a33037d7a675.js"
+  ]
+ },
+ {
+  "body_fp": "-5335111240374446138",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"beforetoggle\",{newState:\"closed\",oldState:\"open\",cancelable:!1}",
+  "n_pages": 1,
+  "pages": [
+   "https://www.thalia.de/"
+  ],
+  "urls": [
+   "https://www.thalia.de/assets/static/shell.a33037d7a675.js"
+  ]
+ },
+ {
+  "body_fp": "-5335111240374446138",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"beforetoggle\",{newState:\"open\",oldState:\"closed\",cancelable:!0}",
+  "n_pages": 1,
+  "pages": [
+   "https://www.thalia.de/"
+  ],
+  "urls": [
+   "https://www.thalia.de/assets/static/shell.a33037d7a675.js"
+  ]
+ },
+ {
+  "body_fp": "2806593897579062415",
+  "event": "SubmitEvent",
+  "has_value": false,
+  "args": "\"submit\",{bubbles:!0,cancelable:!0}",
+  "n_pages": 1,
+  "pages": [
+   "https://www.rewe.de/"
+  ],
+  "urls": [
+   "https://shop.rewe-static.de/shop-base/6241bb69b6ad76de7796bcc0db9255f6da3e142e/static/p-870bec0f.entry.js"
+  ]
+ },
+ {
+  "body_fp": "-1166459704111792863",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "O,{oldState:C,newState:D}",
+  "n_pages": 1,
+  "pages": [
+   "https://www.credit-agricole.fr/particulier/simulation-devis/assurance/devis-habitation.html"
+  ],
+  "urls": [
+   "https://simulations.assurances.credit-agricole.fr/frontend/nh/27636.06d2a5f4dd02d0fe.js"
+  ]
+ },
+ {
+  "body_fp": "-7949905146070167911",
+  "event": "SubmitEvent",
+  "has_value": false,
+  "args": "\"submit\",{bubbles:!0,cancelable:!0}",
+  "n_pages": 1,
+  "pages": [
+   "https://partner.trendyol.com/onboarding/satici-formu/pazaryeri"
+  ],
+  "urls": [
+   "https://cdn.jsdelivr.net/npm/@trendyol/baklava@3.4.0-beta.2/dist/chunk-4UO3W4WP.js"
+  ]
+ },
+ {
+  "body_fp": "-4711608113795388146",
+  "event": "SubmitEvent",
+  "has_value": true,
+  "args": "\\\"submit\\\", {\\n                                                    submitter: a,\\n                                                    cancelable: !0,\\n                                                }",
+  "n_pages": 1,
+  "pages": [
+   "https://www.ikea.com.tr/"
+  ],
+  "urls": [
+   "https://feedback.ikea.com/jfe/form/SV_es2O09UEbJeCH0q?Q_CHL=si&Q_CanScreenCapture=1"
+  ]
+ },
+ {
+  "body_fp": "-5862064935521823653",
+  "event": "SubmitEvent",
+  "has_value": false,
+  "args": "\"submit\",{bubbles:true,cancelable:true,composed:true}",
+  "n_pages": 1,
+  "pages": [
+   "https://www.lassuranceretraite.fr/portail-services-ng/authentication"
+  ],
+  "urls": [
+   "https://www.lassuranceretraite.fr/portail-services-ng/main-MSC7QP5P.js"
+  ]
+ },
+ {
+  "body_fp": "7725447439880263209",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://pk.ethnc.com/collections/women-rozana-2-nov-26"
+  ],
+  "urls": [
+   "https://pk.ethnc.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "7725447439880263209",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://pk.ethnc.com/collections/women-rozana-2-nov-26"
+  ],
+  "urls": [
+   "https://pk.ethnc.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "8924265182424694065",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://invictastores.com/"
+  ],
+  "urls": [
+   "https://invictastores.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "8924265182424694065",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://invictastores.com/"
+  ],
+  "urls": [
+   "https://invictastores.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "5834361145900950994",
+  "event": "SubmitEvent",
+  "has_value": true,
+  "args": "\\\"submit\\\", {\\n                                                    submitter: a,\\n                                                    cancelable: !0,\\n                                                }",
+  "n_pages": 1,
+  "pages": [
+   "https://www.ikea.gr/"
+  ],
+  "urls": [
+   "https://feedback.ikea.com/jfe/form/SV_cCun9q4meAAzltk?Q_CHL=si&Q_CanScreenCapture=1"
+  ]
+ },
+ {
+  "body_fp": "-7446161280159838948",
+  "event": "SubmitEvent",
+  "has_value": false,
+  "args": "\"submit\", { bubbles: true, cancelable: true }",
+  "n_pages": 2,
+  "pages": [
+   "https://www.fandango.com/",
+   "https://www.fandango.com/zero-ad-the-birth-of-christ-2026-240282/movie-overview"
+  ],
+  "urls": [
+   "https://images.fandango.com/fandango-www/screenplay/assets/v2/chunk-MIFXVZ6J.js"
+  ]
+ },
+ {
+  "body_fp": "8125112551993238814",
+  "event": "SubmitEvent",
+  "has_value": false,
+  "args": "\"submit\",{bubbles:!0,cancelable:!0}",
+  "n_pages": 1,
+  "pages": [
+   "https://partner.trendyol.com/onboarding/satici-formu/pazaryeri"
+  ],
+  "urls": [
+   "https://cdn.dsmcdn.com/seller-center/ortak/bundles/production/js/719.85ed7ea6.js"
+  ]
+ },
+ {
+  "body_fp": "-126685707030586980",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://store.taylorswift.com/"
+  ],
+  "urls": [
+   "https://store.taylorswift.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "-126685707030586980",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://store.taylorswift.com/"
+  ],
+  "urls": [
+   "https://store.taylorswift.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "9043833708934965476",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://nobero.com/collections/mens-cargo-pants"
+  ],
+  "urls": [
+   "https://nobero.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "9043833708934965476",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://nobero.com/collections/mens-cargo-pants"
+  ],
+  "urls": [
+   "https://nobero.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "769108496181245549",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://outfitters.com.pk/"
+  ],
+  "urls": [
+   "https://outfitters.com.pk/cdn/shopifycloud/checkout-web/assets/c1/sandbox.C2Bvzfu4.worker.js"
+  ]
+ },
+ {
+  "body_fp": "769108496181245549",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://outfitters.com.pk/"
+  ],
+  "urls": [
+   "https://outfitters.com.pk/cdn/shopifycloud/checkout-web/assets/c1/sandbox.C2Bvzfu4.worker.js"
+  ]
+ },
+ {
+  "body_fp": "-8411615995058849801",
+  "event": "CommandEvent",
+  "has_value": true,
+  "args": "\"command\",{source:this,command:this.command}",
+  "n_pages": 1,
+  "pages": [
+   "https://www.credit-agricole.fr/particulier/simulation-devis/assurance/devis-habitation.html"
+  ],
+  "urls": [
+   "https://simulations.assurances.credit-agricole.fr/frontend/nh/main.8a75d7b1aec11fd2.js"
+  ]
+ },
+ {
+  "body_fp": "-8411615995058849801",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"toggle\",{newState:this.open?\"open\":\"closed\",oldState:this.open?\"closed\":\"open\"}",
+  "n_pages": 1,
+  "pages": [
+   "https://www.credit-agricole.fr/particulier/simulation-devis/assurance/devis-habitation.html"
+  ],
+  "urls": [
+   "https://simulations.assurances.credit-agricole.fr/frontend/nh/main.8a75d7b1aec11fd2.js"
+  ]
+ },
+ {
+  "body_fp": "-8411615995058849801",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"beforetoggle\",{newState:X,oldState:this.open?\"open\":\"closed\",cancelable:!0}",
+  "n_pages": 1,
+  "pages": [
+   "https://www.credit-agricole.fr/particulier/simulation-devis/assurance/devis-habitation.html"
+  ],
+  "urls": [
+   "https://simulations.assurances.credit-agricole.fr/frontend/nh/main.8a75d7b1aec11fd2.js"
+  ]
+ },
+ {
+  "body_fp": "-8411615995058849801",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"toggle\",{oldState:je.oldState,newState:je.newState}",
+  "n_pages": 1,
+  "pages": [
+   "https://www.credit-agricole.fr/particulier/simulation-devis/assurance/devis-habitation.html"
+  ],
+  "urls": [
+   "https://simulations.assurances.credit-agricole.fr/frontend/nh/main.8a75d7b1aec11fd2.js"
+  ]
+ },
+ {
+  "body_fp": "-8411615995058849801",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"beforetoggle\",{oldState:je.oldState,newState:je.newState}",
+  "n_pages": 1,
+  "pages": [
+   "https://www.credit-agricole.fr/particulier/simulation-devis/assurance/devis-habitation.html"
+  ],
+  "urls": [
+   "https://simulations.assurances.credit-agricole.fr/frontend/nh/main.8a75d7b1aec11fd2.js"
+  ]
+ },
+ {
+  "body_fp": "-8411615995058849801",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "\"toggle\",{newState:we.newState,oldState:we.oldState}",
+  "n_pages": 1,
+  "pages": [
+   "https://www.credit-agricole.fr/particulier/simulation-devis/assurance/devis-habitation.html"
+  ],
+  "urls": [
+   "https://simulations.assurances.credit-agricole.fr/frontend/nh/main.8a75d7b1aec11fd2.js"
+  ]
+ },
+ {
+  "body_fp": "-4090578132096581225",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://drdawoodstore.com/collections/body-care"
+  ],
+  "urls": [
+   "https://drdawoodstore.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "-4090578132096581225",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://drdawoodstore.com/collections/body-care"
+  ],
+  "urls": [
+   "https://drdawoodstore.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "3357117728009719447",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://galxboy.co.za/pages/stores"
+  ],
+  "urls": [
+   "https://galxboy.co.za/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "3357117728009719447",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://galxboy.co.za/pages/stores"
+  ],
+  "urls": [
+   "https://galxboy.co.za/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "8892523363374723642",
+  "event": "SubmitEvent",
+  "has_value": true,
+  "args": "\\\"submit\\\", {\\n                                                    submitter: a,\\n                                                    cancelable: !0,\\n                                                }",
+  "n_pages": 1,
+  "pages": [
+   "https://www.ikea.com.tr/ucretsiz-nakliye-kampanyasi"
+  ],
+  "urls": [
+   "https://feedback.ikea.com/jfe/form/SV_es2O09UEbJeCH0q?Q_CHL=si&Q_CanScreenCapture=1"
+  ]
+ },
+ {
+  "body_fp": "117212553911878085",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://nishatlinen.com/collections/luxury"
+  ],
+  "urls": [
+   "https://nishatlinen.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "117212553911878085",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://nishatlinen.com/collections/luxury"
+  ],
+  "urls": [
+   "https://nishatlinen.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "-2371335553051373830",
+  "event": "CommandEvent",
+  "has_value": false,
+  "args": "\"command\",{command:this.command}",
+  "n_pages": 1,
+  "pages": [
+   "https://www.dba.dk/"
+  ],
+  "urls": [
+   "https://assets.dba.dk/pkg/@warp-ds/elements/~2/index.js"
+  ]
+ },
+ {
+  "body_fp": "-1079101880132508335",
+  "event": "CommandEvent",
+  "has_value": false,
+  "args": "\"command\",{command:this.command}",
+  "n_pages": 1,
+  "pages": [
+   "https://www.dba.dk/"
+  ],
+  "urls": [
+   "https://assets.dba.dk/pkg/@warp-ds/elements/2.17.0/index.js",
+   "https://assets.dba.dk/pkg/@warp-ds/elements/v2/index.js"
+  ]
+ },
+ {
+  "body_fp": "6387175140288250705",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://www.boat-lifestyle.com/"
+  ],
+  "urls": [
+   "https://www.boat-lifestyle.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.HjQuj0HQ.worker.js"
+  ]
+ },
+ {
+  "body_fp": "6387175140288250705",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://www.boat-lifestyle.com/"
+  ],
+  "urls": [
+   "https://www.boat-lifestyle.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.HjQuj0HQ.worker.js"
+  ]
+ },
+ {
+  "body_fp": "6352011539423313751",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`aftertoggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://highfy.pk/collections/lattafa"
+  ],
+  "urls": [
+   "https://highfy.pk/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "6352011539423313751",
+  "event": "ToggleEvent",
+  "has_value": false,
+  "args": "`toggle`,{oldState:e,newState:e===`open`?`closed`:`open`}",
+  "n_pages": 1,
+  "pages": [
+   "https://highfy.pk/collections/lattafa"
+  ],
+  "urls": [
+   "https://highfy.pk/cdn/shopifycloud/checkout-web/assets/c1/sandbox.B-Jn3m0y.worker.js"
+  ]
+ },
+ {
+  "body_fp": "5105218415246501063",
+  "event": "SubmitEvent",
+  "has_value": false,
+  "args": "\"submit\"",
+  "n_pages": 1,
+  "pages": [
+   "https://www.gosuslugi.ru/"
+  ],
+  "urls": [
+   "https://gu-st.ru/robot-max/portal/1.0.128/1592.4411020428c10b26.js"
+  ]
+ }
+]

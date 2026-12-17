@@ -1,0 +1,214 @@
+{
+ "bound.10k.mobile.pct": {
+  "value": 0.0524,
+  "definition": "95% upper bound (%) on root pages hitting case 1-4 via script-created events, 0 of 7042 (10k.mobile)"
+ },
+ "bound.r100k.mobile.pct": {
+  "value": 0.0103,
+  "definition": "95% upper bound (%) on root pages hitting case 1-4 via script-created events, 0 of 35710 (r100k.mobile)"
+ },
+ "budget.tib": {
+  "value": 2.3,
+  "definition": "Approved query budget for the run, TiB"
+ },
+ "bytes.denominators.tib": {
+  "value": 2.8e-06,
+  "definition": "TiB processed by queries/denominators.sql"
+ },
+ "bytes.scan_10k.tib": {
+  "value": 0.1247805,
+  "definition": "TiB processed by queries/scan_10k.sql"
+ },
+ "bytes.scan_r100k.tib": {
+  "value": 1.8295271,
+  "definition": "TiB processed by queries/scan_r100k.sql"
+ },
+ "bytes.total.tib": {
+  "value": 1.95,
+  "definition": "TiB processed by all queries"
+ },
+ "npm.packages.ctor": {
+  "value": 27,
+  "definition": "npm packages with a constructor call"
+ },
+ "npm.packages.scanned": {
+  "value": 3743,
+  "definition": "npm packages downloaded and scanned (latest version)"
+ },
+ "npm.packages.value": {
+  "value": 11,
+  "definition": "npm packages with a constructor call passing submitter/source (regex, before review)"
+ },
+ "pages.10k.desktop": {
+  "value": 5882,
+  "definition": "Root pages, desktop, top-10k sample table"
+ },
+ "pages.10k.mobile": {
+  "value": 7042,
+  "definition": "Root pages, mobile, top-10k sample table"
+ },
+ "pages.r100k.mobile": {
+  "value": 35710,
+  "definition": "Root pages, mobile, rank = 100000 bucket, 2026-12-01"
+ },
+ "review.all.patterns": {
+  "value": 19,
+  "definition": "Distinct code patterns reviewed (HTTP Archive, npm, code search)"
+ },
+ "review.httparchive.case.hits": {
+  "value": 0,
+  "definition": "HTTP Archive patterns where case 1, 2, 3 or 4 applies"
+ },
+ "review.httparchive.patterns": {
+  "value": 11,
+  "definition": "Distinct code patterns in the HTTP Archive scans passing a submitter/source, reviewed"
+ },
+ "review.ua.patterns": {
+  "value": 2,
+  "definition": "Reviewed patterns that read a UA-fired submit event's submitter after dispatch"
+ },
+ "scan.10k.CommandEvent.bodies": {
+  "value": 7,
+  "definition": "Distinct bodies constructing CommandEvent (10k)"
+ },
+ "scan.10k.CommandEvent.value.bodies": {
+  "value": 1,
+  "definition": "Distinct bodies constructing CommandEvent with submitter/source (10k)"
+ },
+ "scan.10k.CommandEvent.value.pages.desktop": {
+  "value": 0,
+  "definition": "desktop root pages loading a body that constructs CommandEvent with submitter/source (10k)"
+ },
+ "scan.10k.CommandEvent.value.pages.mobile": {
+  "value": 0,
+  "definition": "mobile root pages loading a body that constructs CommandEvent with submitter/source (10k)"
+ },
+ "scan.10k.SubmitEvent.bodies": {
+  "value": 19,
+  "definition": "Distinct bodies constructing SubmitEvent (10k)"
+ },
+ "scan.10k.SubmitEvent.value.bodies": {
+  "value": 8,
+  "definition": "Distinct bodies constructing SubmitEvent with submitter/source (10k)"
+ },
+ "scan.10k.SubmitEvent.value.pages.desktop": {
+  "value": 3,
+  "definition": "desktop root pages loading a body that constructs SubmitEvent with submitter/source (10k)"
+ },
+ "scan.10k.SubmitEvent.value.pages.mobile": {
+  "value": 3,
+  "definition": "mobile root pages loading a body that constructs SubmitEvent with submitter/source (10k)"
+ },
+ "scan.10k.ToggleEvent.bodies": {
+  "value": 31,
+  "definition": "Distinct bodies constructing ToggleEvent (10k)"
+ },
+ "scan.10k.ToggleEvent.value.bodies": {
+  "value": 0,
+  "definition": "Distinct bodies constructing ToggleEvent with submitter/source (10k)"
+ },
+ "scan.10k.ToggleEvent.value.pages.desktop": {
+  "value": 0,
+  "definition": "desktop root pages loading a body that constructs ToggleEvent with submitter/source (10k)"
+ },
+ "scan.10k.ToggleEvent.value.pages.mobile": {
+  "value": 0,
+  "definition": "mobile root pages loading a body that constructs ToggleEvent with submitter/source (10k)"
+ },
+ "scan.10k.bodies": {
+  "value": 56,
+  "definition": "Distinct bodies matching (10k)"
+ },
+ "scan.10k.pages": {
+  "value": 151,
+  "definition": "Distinct pages (root and secondary) with a match (10k)"
+ },
+ "scan.10k.responses": {
+  "value": 306,
+  "definition": "Responses matching a constructor call (10k)"
+ },
+ "scan.10k.rootpages.desktop": {
+  "value": 55,
+  "definition": "desktop root pages with a match (10k)"
+ },
+ "scan.10k.rootpages.mobile": {
+  "value": 54,
+  "definition": "mobile root pages with a match (10k)"
+ },
+ "scan.r100k.CommandEvent.bodies": {
+  "value": 0,
+  "definition": "Distinct bodies constructing CommandEvent (r100k)"
+ },
+ "scan.r100k.CommandEvent.value.bodies": {
+  "value": 0,
+  "definition": "Distinct bodies constructing CommandEvent with submitter/source (r100k)"
+ },
+ "scan.r100k.CommandEvent.value.pages.mobile": {
+  "value": 0,
+  "definition": "mobile root pages loading a body that constructs CommandEvent with submitter/source (r100k)"
+ },
+ "scan.r100k.SubmitEvent.bodies": {
+  "value": 41,
+  "definition": "Distinct bodies constructing SubmitEvent (r100k)"
+ },
+ "scan.r100k.SubmitEvent.value.bodies": {
+  "value": 25,
+  "definition": "Distinct bodies constructing SubmitEvent with submitter/source (r100k)"
+ },
+ "scan.r100k.SubmitEvent.value.pages.mobile": {
+  "value": 25,
+  "definition": "mobile root pages loading a body that constructs SubmitEvent with submitter/source (r100k)"
+ },
+ "scan.r100k.ToggleEvent.bodies": {
+  "value": 175,
+  "definition": "Distinct bodies constructing ToggleEvent (r100k)"
+ },
+ "scan.r100k.ToggleEvent.value.bodies": {
+  "value": 0,
+  "definition": "Distinct bodies constructing ToggleEvent with submitter/source (r100k)"
+ },
+ "scan.r100k.ToggleEvent.value.pages.mobile": {
+  "value": 0,
+  "definition": "mobile root pages loading a body that constructs ToggleEvent with submitter/source (r100k)"
+ },
+ "scan.r100k.bodies": {
+  "value": 216,
+  "definition": "Distinct bodies matching (r100k)"
+ },
+ "scan.r100k.pages": {
+  "value": 1247,
+  "definition": "Distinct pages (root and secondary) with a match (r100k)"
+ },
+ "scan.r100k.responses": {
+  "value": 1322,
+  "definition": "Responses matching a constructor call (r100k)"
+ },
+ "scan.r100k.rootpages.desktop": {
+  "value": 0,
+  "definition": "desktop root pages with a match (r100k)"
+ },
+ "scan.r100k.rootpages.mobile": {
+  "value": 1247,
+  "definition": "mobile root pages with a match (r100k)"
+ },
+ "sg.calls.value": {
+  "value": 23,
+  "definition": "Constructor calls passing submitter/source in non-engine Sourcegraph files"
+ },
+ "sg.matches": {
+  "value": 384,
+  "definition": "Sourcegraph public code matches for the three constructors"
+ },
+ "sg.repos": {
+  "value": 62,
+  "definition": "Repositories with Sourcegraph matches"
+ },
+ "snippet.after": {
+  "value": 500,
+  "definition": "Characters captured after each constructor call"
+ },
+ "snippet.before": {
+  "value": 300,
+  "definition": "Characters captured before each constructor call"
+ }
+}

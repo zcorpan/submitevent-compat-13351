@@ -1,0 +1,20 @@
+source,event,code,where,value_tree,target_tree,composed,read,cases,note
+httparchive,SubmitEvent,IKEA Skapa button (also bundled on Qualtrics feedback pages),ikea.com.tr; ikea.gr; ikea.co.id; ikea.com.do; ikea.pr; feedback.ikea.com,host (light),closest form (same tree),no,not read,none,setTimeout reads only defaultPrevented
+httparchive,SubmitEvent,Flits store-credit Shopify app,libas.in and other Shopify stores,detached button,closest form (light),no,during dispatch,none,detached element is never retargeted or nulled
+httparchive,CommandEvent,mds-button custom element (Lit),credit-agricole.fr (secondary page),host,getRootNode().getElementById (same tree),no,during dispatch (mds-modal listener),none,commandForElement is declared but never set in the bundle; modal's own close button uses a click handler
+httparchive,SubmitEvent,Shopify theme add-multiplier element,pentik.com; snagtights; fenwick.co.uk; varusteleka.com,this.querySelector button (light),closest product-form form (light),no,not read,none,re-dispatches one stored event object on every click; light DOM only
+httparchive,SubmitEvent,Shopware checkout plugin,selfmade.com,the form itself,the form,no,not read,none,value === target
+httparchive,SubmitEvent,Bill.com Tri design system tri-button,bdc-cdn.com,host,closest form (same tree),no,not read,none,
+httparchive,SubmitEvent,search autocomplete,ni.com,form.querySelector submit (same tree),form,no,not read,none,
+httparchive,SubmitEvent,Conform form library requestSubmit fallback,pantone.com; sing.theworshipinitiative.com,appended hidden button (child of form),form,no,during dispatch,none,reads formaction etc. via submitter in the listener
+httparchive,SubmitEvent,Shopify Hydrogen storefront,cdn.shopify.com oxygen,the form (light),never dispatched,no,read without dispatch,none,
+httparchive,SubmitEvent,Essent crnt button (Lit),essent.nl,host,closest form (same tree),no,not read,none,
+httparchive,SubmitEvent,theme newsletter and requestSubmit fallback,tennis-point.de,null; form.querySelector button,form,no,during dispatch,none,
+npm,SubmitEvent,@public-ui/components (KoliBri),,the form itself,the form,no,not checked,none,value === target
+npm,SubmitEvent,@openui5/sap.ui.webc.main InputElementsFormSupport,,host,parentElement walk to form (same tree),no,not checked,none,
+npm,CommandEvent,@nvidia-elements/viewport minimap,,host (light child or same/outer tree),nve-viewport,no,not checked,none,viewport's shadow template renders no minimap
+npm,CommandEvent,invokers-polyfill; kelp invoker polyfill,,invoker button,commandForElement,no,during dispatch,none,polyfill class only installed where native CommandEvent with source is missing
+npm,SubmitEvent,aspnet-client-validation (also in rizzyui),,UA-fired submit's submitter,form,no,after dispatch (after await and setTimeout),UA-fired (#13351),reads the original UA event's submitter name/value/formaction after dispatch; null under #13351 only if the form is in a shadow tree
+npm,SubmitEvent,@jasonshimmy/custom-elements-runtime event replay,,original event's submitter,replay target,no,after dispatch,UA-fired (#13351),clones captured events for hydration replay
+code-search,SubmitEvent,Chrome DevTools devtools-button,react-native-tvos vendored DevTools frontend,host,this.form (same tree),no,not checked,none,not web content
+code-search,SubmitEvent,Part-DB confirm-before-delete,Part-DB,UA event's submitter (light),form (light),no,during dispatch,none,stores a new event and dispatches it after a dialog
